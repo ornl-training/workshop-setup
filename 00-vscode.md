@@ -19,7 +19,11 @@ workshop for your own work.
 
 ## Installing VSCode
 
-TODO: ORNL Self Service+ on Windows/Mac/Linux? Point to code.visualstudio.com/download?
+For Windows, you can install "Microsoft Visual Studio Code" via the Software Center application.
+
+For MacOS, you can install "MS Visual Studio Code" from the ORNL Self Service+ application.
+
+If on Linux or the above options don't work, then you can download and install VSCode directly from https://code.visualstudio.com/download.
 
 Once done, launch the VSCode application. If successfully installed, you should see something similar
 to the following screenshot.

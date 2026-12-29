@@ -60,6 +60,9 @@ contact: 'dugganjw@ornl.gov'
 # Order of episodes in your lesson
 episodes:
 - 00-vscode.md
+- 01-shell.md
+- 02-git.md
+- 03-python.md
 
 # Information for Learners
 learners: 

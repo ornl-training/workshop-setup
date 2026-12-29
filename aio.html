@@ -241,6 +241,42 @@
 </div>
 <!--/div.accordion-flush-->
 
+<div class="accordion accordion-flush" id="accordionFlush3">
+  <div class="accordion-item">
+    <div class="accordion-header" id="flush-heading3">
+        <a href="01-shell.html">2. Installing the Bash Shell</a>
+    </div>
+<!--/div.accordion-header-->
+
+  </div>
+<!--/div.accordion-item-->
+</div>
+<!--/div.accordion-flush-->
+
+<div class="accordion accordion-flush" id="accordionFlush4">
+  <div class="accordion-item">
+    <div class="accordion-header" id="flush-heading4">
+        <a href="02-git.html">3. Installing Git</a>
+    </div>
+<!--/div.accordion-header-->
+
+  </div>
+<!--/div.accordion-item-->
+</div>
+<!--/div.accordion-flush-->
+
+<div class="accordion accordion-flush" id="accordionFlush5">
+  <div class="accordion-item">
+    <div class="accordion-header" id="flush-heading5">
+        <a href="03-python.html">4. Installing uv for Python</a>
+    </div>
+<!--/div.accordion-header-->
+
+  </div>
+<!--/div.accordion-item-->
+</div>
+<!--/div.accordion-flush-->
+
                 </div>
               </div>
             </div>
@@ -368,6 +404,326 @@ timestamp 42:47.</p>
 </div>
 </div>
 </div>
+</section></section><section id="aio-01-shell"><p>Content from <a href="01-shell.html">Installing the Bash Shell</a></p>
+<hr>
+<p>Last updated on 2026-12-29 |
+
+        <a href="https://github.com/ornl-training/workshop-setup/edit/main/episodes/01-shell.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
+<div class="text-end">
+          <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
+        </div>
+<section><h2 class="section-heading" id="the-bash-shell">The Bash Shell<a class="anchor" aria-label="anchor" href="#the-bash-shell"></a>
+</h2>
+<hr class="half-width">
+<p>Bash is a commonly-used shell that gives you the power to do tasks
+more quickly.</p>
+</section><section><h2 class="section-heading" id="installing-bash">Installing Bash<a class="anchor" aria-label="anchor" href="#installing-bash"></a>
+</h2>
+<hr class="half-width">
+<p>Follow the instructions for your operating system.</p>
+<div class="tabs">
+<nav><div id="nav-tab-1" class="nav nav-tabs" role="tablist">
+<button class="nav-link active" id="nav-tab-1-Windows" name="Windows" data-bs-toggle="tab" data-bs-target="#nav-tabpanel-1-Windows" type="button" role="tab" aria-controls="nav-tabpanel-1-Windows" aria-selected="true">
+  <h3 class="tab-header" id="nav-tab-heading-1-Windows">
+  Windows
+  </h3>
+</button>
+<button class="nav-link" id="nav-tab-1-MacOS" name="MacOS" data-bs-toggle="tab" data-bs-target="#nav-tabpanel-1-MacOS" type="button" role="tab" aria-controls="nav-tabpanel-1-MacOS" aria-selected="false">
+  <h3 class="tab-header" id="nav-tab-heading-1-MacOS">
+  MacOS
+  </h3>
+</button>
+<button class="nav-link" id="nav-tab-1-Linux" name="Linux" data-bs-toggle="tab" data-bs-target="#nav-tabpanel-1-Linux" type="button" role="tab" aria-controls="nav-tabpanel-1-Linux" aria-selected="false">
+  <h3 class="tab-header" id="nav-tab-heading-1-Linux">
+  Linux
+  </h3>
+</button>
+</div>
+</nav><div id="nav-tabContent-1" class="tab-content">
+<div id="nav-tabpanel-1-Windows" class="tab-pane show active" aria-labelledby="nav-tab-1-Windows" role="tabpanel">
+<ol style="list-style-type: decimal">
+<li>Click on “Next” four times (two times if you’ve previously installed
+Git). You don’t need to change anything in the Information, location,
+components, and start menu screens.</li>
+<li>
+<strong>From the dropdown menu, “Choosing the default editor used by
+Git”, select “Use Visual Studio Code as Git’s default editor” and click
+on “Next”.</strong> (This requires VSCode to be installed already, see
+<a href="00-vscode.html">Installing VSCode</a>.)</li>
+<li>On the page that says “Adjusting the name of the initial branch in
+new repositories”, ensure that “Let Git decide” is selected and click on
+“Next”. This will ensure the highest level of compatibility for our
+lessons.</li>
+<li>Ensure that “Git from the command line and also from 3rd-party
+software” is selected and click on “Next”. (If you don’t do this Git
+Bash will not work properly, requiring you to remove the Git Bash
+installation, re-run the installer and to select the “Git from the
+command line and also from 3rd-party software” option.)</li>
+<li>Select “Use bundled OpenSSH” and click on “Next”.</li>
+<li>Ensure that “Use the native Windows Secure Channel Library” is
+selected and click on “Next”.</li>
+<li>Ensure that “Checkout Windows-style, commit Unix-style line endings”
+is selected and click on “Next”.</li>
+<li><strong>Ensure that “Use Windows’ default console window” is
+selected and click on “Next”.</strong></li>
+<li>Ensure that “Default (fast-forward or merge)” is selected and click
+on “Next”.</li>
+<li>Ensure that “Git Credential Manager” is selected and click on
+“Next”.</li>
+<li>Ensure that “Enable file system caching” is selected and click on
+“Next”.</li>
+<li>Click on “Install”.</li>
+<li>Click on “Finish” or “Next”.</li>
+</ol>
+<ol style="list-style-type: decimal">
+<li>Open command prompt (Open Start Menu then type <code>cmd</code> and
+press <kbd>Enter</kbd>).</li>
+<li>Type the following line into the command prompt window exactly as
+shown: <code>setx HOME "%USERPROFILE%"</code>
+</li>
+<li>Press <kbd>Enter</kbd>, you should see
+<code>SUCCESS: Specified value was saved.</code>
+</li>
+<li>Quit command prompt by typing <code>exit</code> then pressing
+<kbd>Enter</kbd>.</li>
+</ol>
+<ol style="list-style-type: decimal">
+<li>Download the Git for Windows <a href="https://gitforwindows.org/" class="external-link">installer</a>.</li>
+<li>Run the installer and follow the steps below:
+<ol style="list-style-type: decimal">
+<li>Click on “Next” four times (two times if you’ve previously installed
+Git). You don’t need to change anything in the Information, location,
+components, and start menu screens.</li>
+<li>
+<strong>From the dropdown menu, “Choosing the default editor used by
+Git”, select “Use Visual Studio Code as Git’s default editor” and click
+on “Next”.</strong> (This requires VSCode to be installed already, see
+<a href="00-vscode.html">Installing VSCode</a>.)</li>
+<li>On the page that says “Adjusting the name of the initial branch in
+new repositories”, ensure that “Let Git decide” is selected and click on
+“Next”. This will ensure the highest level of compatibility for our
+lessons.</li>
+<li>Ensure that “Git from the command line and also from 3rd-party
+software” is selected and click on “Next”. (If you don’t do this Git
+Bash will not work properly, requiring you to remove the Git Bash
+installation, re-run the installer and to select the “Git from the
+command line and also from 3rd-party software” option.)</li>
+<li>Select “Use bundled OpenSSH” and click on “Next”.</li>
+<li>Ensure that “Use the native Windows Secure Channel Library” is
+selected and click on “Next”.</li>
+<li>Ensure that “Checkout Windows-style, commit Unix-style line endings”
+is selected and click on “Next”.</li>
+<li><strong>Ensure that “Use Windows’ default console window” is
+selected and click on “Next”.</strong></li>
+<li>Ensure that “Default (fast-forward or merge)” is selected and click
+on “Next”.</li>
+<li>Ensure that “Git Credential Manager” is selected and click on
+“Next”.</li>
+<li>Ensure that “Enable file system caching” is selected and click on
+“Next”.</li>
+<li>Click on “Install”.</li>
+<li>Click on “Finish” or “Next”.</li>
+</ol>
+</li>
+<li>If your “HOME” environment variable is not set (or you don’t know
+what this is):
+<ol style="list-style-type: decimal">
+<li>Open command prompt (Open Start Menu then type <code>cmd</code> and
+press <kbd>Enter</kbd>).</li>
+<li>Type the following line into the command prompt window exactly as
+shown: <code>setx HOME "%USERPROFILE%"</code>
+</li>
+<li>Press <kbd>Enter</kbd>, you should see
+<code>SUCCESS: Specified value was saved.</code>
+</li>
+<li>Quit command prompt by typing <code>exit</code> then pressing
+<kbd>Enter</kbd>.</li>
+</ol>
+</li>
+</ol>
+<p>This will provide you with both Git and Bash in the Git Bash
+program.</p>
+</div>
+<div id="nav-tabpanel-1-MacOS" class="tab-pane" aria-labelledby="nav-tab-1-MacOS" role="tabpanel">
+<p>The default shell in Mac OS X Ventura and newer versions is Zsh, but
+Bash is available in all versions, so no need to install anything. You
+access Bash from the Terminal (found in
+<code>/Applications/Utilities</code>). You may want to keep Terminal in
+your dock for this workshop.</p>
+<p>To see if your default shell is Bash type <code>echo $SHELL</code> in
+Terminal and press the <kbd>Return</kbd> key. If the message printed
+does not end with ‘/bash’ then your default is something else, you can
+change your current shell to Bash by typing <code>bash</code> and then
+pressing <kbd>Return</kbd>. To check your current shell type
+<code>echo $0</code> and press <kbd>Return</kbd>.</p>
+<p>To change your default shell to Bash type
+<code>chsh -s /bin/bash</code> and press the <kbd>Return</kbd> key, then
+reboot for the change to take effect. To change your default back to
+Zsh, type <code>chsh -s /bin/zsh</code>, press the <kbd>Return</kbd> key
+and reboot. To check available shells, type
+<code>cat /etc/shells</code>.</p>
+</div>
+<div id="nav-tabpanel-1-Linux" class="tab-pane" aria-labelledby="nav-tab-1-Linux" role="tabpanel">
+<p>The default shell is usually Bash and there is usually no need to
+install anything.</p>
+<p>To see if your default shell is Bash type <code>echo $SHELL</code> in
+a terminal and press the <kbd>Return</kbd> key. If the message printed
+does not end with ‘/bash’ then your default is something else, you can
+change your current shell to Bash by typing <code>bash</code> and then
+pressing <kbd>Return</kbd>. To check your current shell type
+<code>echo $0</code> and press <kbd>Return</kbd>.</p>
+<p>To change your default shell to Bash type
+<code>chsh -s /bin/bash</code> and press the <kbd>Return</kbd> key, then
+reboot for the change to take effect. To check available shells, type
+<code>cat /etc/shells</code>.</p>
+</div>
+</div>
+</div>
+</section><section><h2 class="section-heading" id="verifying-the-installation">Verifying the Installation<a class="anchor" aria-label="anchor" href="#verifying-the-installation"></a>
+</h2>
+<hr class="half-width">
+<p>VSCode has a built-in terminal, which we will use to check that Bash
+is available.</p>
+<ol style="list-style-type: decimal">
+<li>If VSCode was open while you installed Bash, close all of its
+windows and launch it again so that it can find the new software.</li>
+<li>From the menu bar at the top of VSCode, select “Terminal” and then
+“New Terminal”. A terminal panel will open at the bottom of the
+window.</li>
+<li>
+<strong>On Windows only</strong>, the new terminal will usually be
+PowerShell instead of Bash. To switch, click the down arrow next to the
+“+” in the top right of the terminal panel, click “Select Default
+Profile”, and choose “Git Bash”. Then open another terminal with
+“Terminal” and “New Terminal”.</li>
+<li>Type the following command into the terminal and press
+<kbd>Enter</kbd>/<kbd>Return</kbd>:</li>
+</ol>
+<div class="codewrapper sourceCode" id="cb1">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" tabindex="-1" aria-label="code-block-1-1"></a><span class="fu">bash</span> <span class="at">--version</span></span></code></pre>
+</div>
+<p>If Bash is available, you should see a message that starts with
+<code>GNU bash, version</code>.</p>
+</section></section><section id="aio-02-git"><p>Content from <a href="02-git.html">Installing Git</a></p>
+<hr>
+<p>Last updated on 2026-12-29 |
+
+        <a href="https://github.com/ornl-training/workshop-setup/edit/main/episodes/02-git.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
+<div class="text-end">
+          <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
+        </div>
+<section><h2 class="section-heading" id="git">Git<a class="anchor" aria-label="anchor" href="#git"></a>
+</h2>
+<hr class="half-width">
+<p>Git is a version control system that lets you track who made changes
+to what when and has options for easily updating a shared or public
+version of your code on <a href="https://github.com/" class="external-link">github.com</a>.
+You will need a <a href="https://help.github.com/articles/supported-browsers/" class="external-link">supported
+web browser</a>.</p>
+<p>You will need an account at <a href="https://github.com/" class="external-link">github.com</a> for parts of the Git lesson.
+Basic GitHub accounts are free. We encourage you to create a GitHub
+account if you don’t have one already. Please consider what personal
+information you’d like to reveal. For example, you may want to review
+these <a href="https://help.github.com/articles/keeping-your-email-address-private/" class="external-link">instructions
+for keeping your email address private</a> provided at GitHub.</p>
+</section><section><h2 class="section-heading" id="installing-git">Installing Git<a class="anchor" aria-label="anchor" href="#installing-git"></a>
+</h2>
+<hr class="half-width">
+<p>Follow the instructions for your operating system.</p>
+<div class="tabs">
+<nav><div id="nav-tab-1" class="nav nav-tabs" role="tablist">
+<button class="nav-link active" id="nav-tab-1-Windows" name="Windows" data-bs-toggle="tab" data-bs-target="#nav-tabpanel-1-Windows" type="button" role="tab" aria-controls="nav-tabpanel-1-Windows" aria-selected="true">
+  <h3 class="tab-header" id="nav-tab-heading-1-Windows">
+  Windows
+  </h3>
+</button>
+<button class="nav-link" id="nav-tab-1-MacOS" name="MacOS" data-bs-toggle="tab" data-bs-target="#nav-tabpanel-1-MacOS" type="button" role="tab" aria-controls="nav-tabpanel-1-MacOS" aria-selected="false">
+  <h3 class="tab-header" id="nav-tab-heading-1-MacOS">
+  MacOS
+  </h3>
+</button>
+<button class="nav-link" id="nav-tab-1-Linux" name="Linux" data-bs-toggle="tab" data-bs-target="#nav-tabpanel-1-Linux" type="button" role="tab" aria-controls="nav-tabpanel-1-Linux" aria-selected="false">
+  <h3 class="tab-header" id="nav-tab-heading-1-Linux">
+  Linux
+  </h3>
+</button>
+</div>
+</nav><div id="nav-tabContent-1" class="tab-content">
+<div id="nav-tabpanel-1-Windows" class="tab-pane show active" role="tabpanel" aria-labelledby="nav-tab-1-Windows">
+<p>Git should be installed on your computer as part of your Bash install
+(see the <a href="01-shell.html">Bash installation
+instructions</a>).</p>
+</div>
+<div id="nav-tabpanel-1-MacOS" class="tab-pane" role="tabpanel" aria-labelledby="nav-tab-1-MacOS">
+<p>Please open the Terminal app, type <code>git --version</code> and
+press <kbd>Return</kbd>. If it’s not installed already, follow the
+instructions to <code>Install</code> the “command line developer tools”.
+<strong>Do not click</strong> “Get Xcode”, because that will take too
+long and is not necessary for our Git lesson. After installing these
+tools, there won’t be anything in your <code>/Applications</code>
+folder, as they and Git are command line programs.</p>
+</div>
+<div id="nav-tabpanel-1-Linux" class="tab-pane" role="tabpanel" aria-labelledby="nav-tab-1-Linux">
+<p>If Git is not already available on your machine you can try to
+install it via your distro’s package manager. For Debian/Ubuntu run
+<code>sudo apt-get install git</code> and for Fedora run
+<code>sudo dnf install git</code>.</p>
+</div>
+</div>
+</div>
+</section><section><h2 class="section-heading" id="verifying-the-installation">Verifying the Installation<a class="anchor" aria-label="anchor" href="#verifying-the-installation"></a>
+</h2>
+<hr class="half-width">
+<p>In VSCode, open a terminal by selecting “Terminal” and then “New
+Terminal” from the menu bar. On Windows, this should be a Git Bash
+terminal, as set up in <a href="01-shell.html">Installing the Bash
+Shell</a>. Then run:</p>
+<div class="codewrapper sourceCode" id="cb1">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" tabindex="-1" aria-label="code-block-1-1"></a><span class="fu">git</span> <span class="at">--version</span></span></code></pre>
+</div>
+<p>If Git is installed, you should see a message that starts with
+<code>git version</code>.</p>
+</section></section><section id="aio-03-python"><p>Content from <a href="03-python.html">Installing uv for Python</a></p>
+<hr>
+<p>Last updated on 2026-12-29 |
+
+        <a href="https://github.com/ornl-training/workshop-setup/edit/main/episodes/03-python.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
+<div class="text-end">
+          <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
+        </div>
+<section><h2 class="section-heading" id="python-and-uv">Python and uv<a class="anchor" aria-label="anchor" href="#python-and-uv"></a>
+</h2>
+<hr class="half-width">
+<p><a href="https://python.org" class="external-link">Python</a> is a popular language for
+research computing, and great for general-purpose programming as well.
+Installing all of its research packages individually can be a bit
+difficult, so we will use <a href="https://docs.astral.sh/uv/" class="external-link">uv</a> to
+install and manage Python.</p>
+</section><section><h2 class="section-heading" id="installing-uv">Installing uv<a class="anchor" aria-label="anchor" href="#installing-uv"></a>
+</h2>
+<hr class="half-width">
+<p>Follow the <a href="https://docs.astral.sh/uv/getting-started/installation/" class="external-link">uv
+installation instructions</a> to install uv on your system. We will use
+uv to install Python as a part of the workshop, so you do not need to
+install Python yourself.</p>
+</section><section><h2 class="section-heading" id="verifying-the-installation">Verifying the Installation<a class="anchor" aria-label="anchor" href="#verifying-the-installation"></a>
+</h2>
+<hr class="half-width">
+<p>If VSCode was open while you installed uv, close all of its windows
+and launch it again so that it can find uv. Then open a terminal by
+selecting “Terminal” and then “New Terminal” from the menu bar. On
+Windows, this should be a Git Bash terminal, as set up in <a href="01-shell.html">Installing the Bash Shell</a>. Then run:</p>
+<div class="codewrapper sourceCode" id="cb1">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" tabindex="-1" aria-label="code-block-1-1"></a><span class="ex">uv</span> <span class="at">--version</span></span></code></pre>
+</div>
+<p>If uv is installed, you should see a message that starts with
+<code>uv</code>, followed by a version number.</p>
 </section></section>
 </div>
     </main>

@@ -7,6 +7,15 @@
     <loc>https://ornl-training.github.io/workshop-setup/00-vscode.html</loc>
   </url>
   <url>
+    <loc>https://ornl-training.github.io/workshop-setup/01-shell.html</loc>
+  </url>
+  <url>
+    <loc>https://ornl-training.github.io/workshop-setup/02-git.html</loc>
+  </url>
+  <url>
+    <loc>https://ornl-training.github.io/workshop-setup/03-python.html</loc>
+  </url>
+  <url>
     <loc>https://ornl-training.github.io/workshop-setup/404.html</loc>
   </url>
   <url>
@@ -29,6 +38,15 @@
   </url>
   <url>
     <loc>https://ornl-training.github.io/workshop-setup/instructor/00-vscode.html</loc>
+  </url>
+  <url>
+    <loc>https://ornl-training.github.io/workshop-setup/instructor/01-shell.html</loc>
+  </url>
+  <url>
+    <loc>https://ornl-training.github.io/workshop-setup/instructor/02-git.html</loc>
+  </url>
+  <url>
+    <loc>https://ornl-training.github.io/workshop-setup/instructor/03-python.html</loc>
   </url>
   <url>
     <loc>https://ornl-training.github.io/workshop-setup/instructor/404.html</loc>

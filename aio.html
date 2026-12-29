@@ -350,12 +350,40 @@
         
 <section id="aio-00-vscode"><p>Content from <a href="00-vscode.html">Installing VSCode</a></p>
 <hr>
-<p>Last updated on 2026-12-04 |
+<p>Last updated on 2026-12-29 |
 
         <a href="https://github.com/ornl-training/workshop-setup/edit/main/episodes/00-vscode.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <div class="text-end">
           <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
         </div>
+<div class="overview card">
+<h2 class="card-header">Overview</h2>
+<div class="row g-0">
+<div class="col-md-4">
+<div class="card-body">
+<div class="inner">
+<h3 class="card-title">Questions</h3>
+<ul>
+<li>What program will I use to write code in the workshop?</li>
+<li>How do I create a file and find it again later?</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-8">
+<div class="card-body">
+<div class="inner bordered">
+<h3 class="card-title">Objectives</h3>
+<ul>
+<li>Install and open VSCode.</li>
+<li>Create a folder, save a file in it, and find that file on your
+computer.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
 <section><h2 class="section-heading" id="the-integrated-development-environment-ide">The Integrated Development Environment (IDE)<a class="anchor" aria-label="anchor" href="#the-integrated-development-environment-ide"></a>
 </h2>
 <hr class="half-width">
@@ -398,9 +426,92 @@ Beginners | 2026</a>.</p>
 <h3 class="callout-title">AI Features in VSCode</h3>
 <div class="callout-content">
 <p>By default, a new installation of VSCode will have built-in AI
-features enabled, and we recommend you turn them off initially. The VS
-Code for Absolute Beginners video has instructions for doing this at
+features enabled, and we recommend you turn them off initially. The “VS
+Code for Absolute Beginners” video has instructions for doing this at
 timestamp 42:47.</p>
+</div>
+</div>
+</div>
+</section><section><h2 class="section-heading" id="files-and-folders">Files and Folders<a class="anchor" aria-label="anchor" href="#files-and-folders"></a>
+</h2>
+<hr class="half-width">
+<p>A <strong>file</strong> holds information, such as a document, an
+image, or the code for a program. A <strong>folder</strong> holds files
+and other folders. Programmers often call a folder a
+<strong>directory</strong>, but the two words mean the same thing for
+our purposes.</p>
+<p>When you write code, you need to know which folder your files are in.
+In VSCode, you will usually start by opening the folder you want to work
+in.</p>
+<div id="create-and-find-a-file" class="callout challenge">
+<div class="callout-square">
+<i class="callout-icon" data-feather="zap"></i>
+</div>
+<span class="callout-header">Challenge</span>
+<div id="create-and-find-a-file" class="callout-inner">
+<h3 class="callout-title">Create and Find a File</h3>
+<div class="callout-content">
+<ol style="list-style-type: decimal">
+<li>In VSCode, select “File” and then “Open Folder…” from the menu
+bar.</li>
+<li>Go to your Documents folder, create a new folder named
+<code>workshop-practice</code>, and open it. If VSCode asks whether you
+trust the authors of the files in this folder, choose “Yes”. You are the
+author!</li>
+<li>Create a new file named <code>notes.txt</code> in the folder, type a
+sentence in it, and save it.</li>
+<li>Without using VSCode, find <code>notes.txt</code> on your
+computer.</li>
+</ol>
+</div>
+</div>
+</div>
+<div id="accordionSolution1" class="accordion challenge-accordion accordion-flush">
+<div class="accordion-item">
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
+  <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
+</button>
+<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
+<div class="accordion-body">
+<ul>
+<li>
+<strong>To create the folder:</strong> in the window that appears
+after “Open Folder…”, click “New folder” on Windows or “New Folder” on
+MacOS. Name it <code>workshop-practice</code>, select it, and click
+“Select Folder” or “Open”.</li>
+<li>
+<strong>To create the file:</strong> the Explorer panel on the left
+of VSCode shows the name of your folder. Move your mouse over that name
+and click the “New File…” icon next to it. Type <code>notes.txt</code>
+and press <kbd>Enter</kbd>/<kbd>Return</kbd>.</li>
+<li>
+<strong>To save the file:</strong> press
+<kbd>Ctrl</kbd>+<kbd>S</kbd> on Windows and Linux, or
+<kbd>Cmd</kbd>+<kbd>S</kbd> on MacOS. A dot next to the file’s name in
+its tab means that it has changes you haven’t saved yet.</li>
+<li>
+<strong>To find the file:</strong> open File Explorer on Windows or
+Finder on MacOS, go to Documents, and open
+<code>workshop-practice</code>. Windows may show the file as
+<code>notes</code>, because it can hide the ending of a file’s
+name.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div id="keypoints1" class="callout keypoints">
+<div class="callout-square">
+<i class="callout-icon" data-feather="key"></i>
+</div>
+<h2 class="callout-header">Key Points</h2>
+<div class="callout-inner">
+<div class="callout-content">
+<ul>
+<li>VSCode is the program we will use to write code.</li>
+<li>“Folder” and “directory” mean the same thing.</li>
+<li>Open the folder you want to work in, and save your files there.</li>
+</ul>
 </div>
 </div>
 </div>
@@ -412,11 +523,43 @@ timestamp 42:47.</p>
 <div class="text-end">
           <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
         </div>
+<div class="overview card">
+<h2 class="card-header">Overview</h2>
+<div class="row g-0">
+<div class="col-md-4">
+<div class="card-body">
+<div class="inner">
+<h3 class="card-title">Questions</h3>
+<ul>
+<li>What are a terminal and a shell?</li>
+<li>How do I get Bash on my computer?</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-8">
+<div class="card-body">
+<div class="inner bordered">
+<h3 class="card-title">Objectives</h3>
+<ul>
+<li>Install Bash, if your computer doesn’t already have it.</li>
+<li>Open a terminal in VSCode and run a command.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
 <section><h2 class="section-heading" id="the-bash-shell">The Bash Shell<a class="anchor" aria-label="anchor" href="#the-bash-shell"></a>
 </h2>
 <hr class="half-width">
-<p>Bash is a commonly-used shell that gives you the power to do tasks
-more quickly.</p>
+<p>Most of the time, you tell your computer what to do by clicking on
+things. You can also do it by typing commands. A
+<strong>terminal</strong> is the window you type commands into, and a
+<strong>shell</strong> is the program that reads each command and runs
+it. Bash is a commonly-used shell.</p>
+<p>On this page you only need to install Bash and check that it works.
+You don’t need to know any commands yet.</p>
 </section><section><h2 class="section-heading" id="installing-bash">Installing Bash<a class="anchor" aria-label="anchor" href="#installing-bash"></a>
 </h2>
 <hr class="half-width">
@@ -440,7 +583,7 @@ more quickly.</p>
 </button>
 </div>
 </nav><div id="nav-tabContent-1" class="tab-content">
-<div id="nav-tabpanel-1-Windows" class="tab-pane show active" aria-labelledby="nav-tab-1-Windows" role="tabpanel">
+<div id="nav-tabpanel-1-Windows" class="tab-pane show active" role="tabpanel" aria-labelledby="nav-tab-1-Windows">
 <ol style="list-style-type: decimal">
 <li>Click on “Next” four times (two times if you’ve previously installed
 Git). You don’t need to change anything in the Information, location,
@@ -544,42 +687,54 @@ shown: <code>setx HOME "%USERPROFILE%"</code>
 <p>This will provide you with both Git and Bash in the Git Bash
 program.</p>
 </div>
-<div id="nav-tabpanel-1-MacOS" class="tab-pane" aria-labelledby="nav-tab-1-MacOS" role="tabpanel">
-<p>The default shell in Mac OS X Ventura and newer versions is Zsh, but
-Bash is available in all versions, so no need to install anything. You
-access Bash from the Terminal (found in
-<code>/Applications/Utilities</code>). You may want to keep Terminal in
-your dock for this workshop.</p>
-<p>To see if your default shell is Bash type <code>echo $SHELL</code> in
-Terminal and press the <kbd>Return</kbd> key. If the message printed
-does not end with ‘/bash’ then your default is something else, you can
-change your current shell to Bash by typing <code>bash</code> and then
-pressing <kbd>Return</kbd>. To check your current shell type
-<code>echo $0</code> and press <kbd>Return</kbd>.</p>
-<p>To change your default shell to Bash type
-<code>chsh -s /bin/bash</code> and press the <kbd>Return</kbd> key, then
-reboot for the change to take effect. To change your default back to
-Zsh, type <code>chsh -s /bin/zsh</code>, press the <kbd>Return</kbd> key
-and reboot. To check available shells, type
-<code>cat /etc/shells</code>.</p>
+<div id="nav-tabpanel-1-MacOS" class="tab-pane" role="tabpanel" aria-labelledby="nav-tab-1-MacOS">
+<p>Bash is already on your Mac, so you don’t need to install anything.
+Since MacOS 10.15 (Catalina), a new terminal starts a similar shell
+called Zsh instead. That’s fine for this setup, and you can start Bash
+at any time by typing <code>bash</code> in a terminal and pressing
+<kbd>Return</kbd>.</p>
 </div>
-<div id="nav-tabpanel-1-Linux" class="tab-pane" aria-labelledby="nav-tab-1-Linux" role="tabpanel">
+<div id="nav-tabpanel-1-Linux" class="tab-pane" role="tabpanel" aria-labelledby="nav-tab-1-Linux">
 <p>The default shell is usually Bash and there is usually no need to
 install anything.</p>
-<p>To see if your default shell is Bash type <code>echo $SHELL</code> in
-a terminal and press the <kbd>Return</kbd> key. If the message printed
-does not end with ‘/bash’ then your default is something else, you can
-change your current shell to Bash by typing <code>bash</code> and then
-pressing <kbd>Return</kbd>. To check your current shell type
-<code>echo $0</code> and press <kbd>Return</kbd>.</p>
-<p>To change your default shell to Bash type
-<code>chsh -s /bin/bash</code> and press the <kbd>Return</kbd> key, then
-reboot for the change to take effect. To check available shells, type
-<code>cat /etc/shells</code>.</p>
 </div>
 </div>
 </div>
-</section><section><h2 class="section-heading" id="verifying-the-installation">Verifying the Installation<a class="anchor" aria-label="anchor" href="#verifying-the-installation"></a>
+<div id="optional-making-bash-your-default-shell-on-macos-or-linux" class="callout">
+<div class="callout-square">
+<i class="callout-icon" data-feather="bell"></i>
+</div>
+<span class="callout-header">Callout</span>
+<div id="optional-making-bash-your-default-shell-on-macos-or-linux" class="callout-inner">
+<h3 class="callout-title">Optional: Making Bash Your Default Shell on
+MacOS or Linux</h3>
+<div class="callout-content">
+<p>You don’t need to do this to finish the setup.</p>
+<p>To see your default shell, type <code>echo $SHELL</code> in a
+terminal and press <kbd>Enter</kbd>/<kbd>Return</kbd>. If the message
+printed does not end with <code>/bash</code>, you can change your
+default by running <code>chsh -s /bin/bash</code> and then rebooting. To
+change back to Zsh, run <code>chsh -s /bin/zsh</code> and reboot. To
+list the available shells, run <code>cat /etc/shells</code>.</p>
+</div>
+</div>
+</div>
+</section><section><h2 class="section-heading" id="typing-commands">Typing Commands<a class="anchor" aria-label="anchor" href="#typing-commands"></a>
+</h2>
+<hr class="half-width">
+<p>You will use the same steps every time you run a command:</p>
+<ol style="list-style-type: decimal">
+<li>Wait for the <strong>prompt</strong>. This is a short piece of text,
+often ending in <code>$</code> or <code>%</code>, that means the shell
+is ready for a command.</li>
+<li>Type the command exactly as shown, or copy and paste it. To paste
+into the VSCode terminal, press <kbd>Ctrl</kbd>+<kbd>V</kbd> on Windows,
+<kbd>Cmd</kbd>+<kbd>V</kbd> on MacOS, or
+<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd> on Linux.</li>
+<li>Press <kbd>Enter</kbd>/<kbd>Return</kbd> to run it.</li>
+<li>Wait for the prompt to come back, which means the command has
+finished. Some commands print nothing when they succeed.</li>
+</ol></section><section><h2 class="section-heading" id="verifying-the-installation">Verifying the Installation<a class="anchor" aria-label="anchor" href="#verifying-the-installation"></a>
 </h2>
 <hr class="half-width">
 <p>VSCode has a built-in terminal, which we will use to check that Bash
@@ -606,6 +761,23 @@ Profile”, and choose “Git Bash”. Then open another terminal with
 </div>
 <p>If Bash is available, you should see a message that starts with
 <code>GNU bash, version</code>.</p>
+<div id="keypoints1" class="callout keypoints">
+<div class="callout-square">
+<i class="callout-icon" data-feather="key"></i>
+</div>
+<h2 class="callout-header">Key Points</h2>
+<div class="callout-inner">
+<div class="callout-content">
+<ul>
+<li>A terminal is where you type commands, and a shell is the program
+that runs them.</li>
+<li>Open a terminal in VSCode with “Terminal” and then “New
+Terminal”.</li>
+<li>On Windows, use a Git Bash terminal for the workshop.</li>
+</ul>
+</div>
+</div>
+</div>
 </section></section><section id="aio-02-git"><p>Content from <a href="02-git.html">Installing Git</a></p>
 <hr>
 <p>Last updated on 2026-12-29 |
@@ -614,20 +786,40 @@ Profile”, and choose “Git Bash”. Then open another terminal with
 <div class="text-end">
           <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
         </div>
+<div class="overview card">
+<h2 class="card-header">Overview</h2>
+<div class="row g-0">
+<div class="col-md-4">
+<div class="card-body">
+<div class="inner">
+<h3 class="card-title">Questions</h3>
+<ul>
+<li>What is Git, and how is it different from GitHub and GitLab?</li>
+<li>Which accounts do I need?</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-8">
+<div class="card-body">
+<div class="inner bordered">
+<h3 class="card-title">Objectives</h3>
+<ul>
+<li>Install Git and check that it works.</li>
+<li>Set up the accounts you need for the Git lesson.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
 <section><h2 class="section-heading" id="git">Git<a class="anchor" aria-label="anchor" href="#git"></a>
 </h2>
 <hr class="half-width">
-<p>Git is a version control system that lets you track who made changes
-to what when and has options for easily updating a shared or public
-version of your code on <a href="https://github.com/" class="external-link">github.com</a>.
-You will need a <a href="https://help.github.com/articles/supported-browsers/" class="external-link">supported
-web browser</a>.</p>
-<p>You will need an account at <a href="https://github.com/" class="external-link">github.com</a> for parts of the Git lesson.
-Basic GitHub accounts are free. We encourage you to create a GitHub
-account if you don’t have one already. Please consider what personal
-information you’d like to reveal. For example, you may want to review
-these <a href="https://help.github.com/articles/keeping-your-email-address-private/" class="external-link">instructions
-for keeping your email address private</a> provided at GitHub.</p>
+<p>Git is a program that keeps a history of your files, so you can see
+what changed, when it changed, who changed it, and go back to earlier
+versions of your files. This is called <strong>version control</strong>.
+Git runs on your own computer and doesn’t need an account.</p>
 </section><section><h2 class="section-heading" id="installing-git">Installing Git<a class="anchor" aria-label="anchor" href="#installing-git"></a>
 </h2>
 <hr class="half-width">
@@ -687,6 +879,44 @@ Shell</a>. Then run:</p>
 </div>
 <p>If Git is installed, you should see a message that starts with
 <code>git version</code>.</p>
+</section><section><h2 class="section-heading" id="where-git-projects-live-online">Where Git Projects Live Online<a class="anchor" aria-label="anchor" href="#where-git-projects-live-online"></a>
+</h2>
+<hr class="half-width">
+<p>People often keep a copy of a Git project on a website, so that they
+can share it and work on it with others. The most popular website for
+this is <a href="https://github.com" class="external-link">GitHub</a>, but since it is an
+external resource, we don’t typically put ORNL-owned software there.</p>
+<div class="section level3">
+<h3 id="ornl-gitlab">ORNL GitLab<a class="anchor" aria-label="anchor" href="#ornl-gitlab"></a>
+</h3>
+<p>Instead, we normally use one of ORNL’s self-managed GitLab instances,
+which offer similar functionality to GitHub. For our workshops, we will
+use the low-sensitivity instance <a href="https://code.ornl.gov/" class="external-link">code.ornl.gov</a>.</p>
+<ol style="list-style-type: decimal">
+<li>Open <a href="https://code.ornl.gov/" class="external-link">code.ornl.gov</a> in your web
+browser.</li>
+<li>Sign in.</li>
+<li>Check that you see a GitLab page with your account’s icon on
+it.</li>
+</ol>
+<p>If you can’t sign in, contact the workshop organizers.</p>
+<div id="keypoints1" class="callout keypoints">
+<div class="callout-square">
+<i class="callout-icon" data-feather="key"></i>
+</div>
+<h2 class="callout-header">Key Points</h2>
+<div class="callout-inner">
+<div class="callout-content">
+<ul>
+<li>Git is a program on your computer. GitHub and GitLab are websites
+that hold copies of Git projects.</li>
+<li>ORNL’s low-sensitivity GitLab site is code.ornl.gov.</li>
+<li>You need an account on code.ornl.gov for the Git lesson.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
 </section></section><section id="aio-03-python"><p>Content from <a href="03-python.html">Installing uv for Python</a></p>
 <hr>
 <p>Last updated on 2026-12-29 |
@@ -695,35 +925,181 @@ Shell</a>. Then run:</p>
 <div class="text-end">
           <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
         </div>
+<div class="overview card">
+<h2 class="card-header">Overview</h2>
+<div class="row g-0">
+<div class="col-md-4">
+<div class="card-body">
+<div class="inner">
+<h3 class="card-title">Questions</h3>
+<ul>
+<li>What do I need to install before I can use Python in the
+workshop?</li>
+<li>How do I know that I’m ready?</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md-8">
+<div class="card-body">
+<div class="inner bordered">
+<h3 class="card-title">Objectives</h3>
+<ul>
+<li>Install uv and check that it works.</li>
+<li>Confirm that all of your workshop setup is complete.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
 <section><h2 class="section-heading" id="python-and-uv">Python and uv<a class="anchor" aria-label="anchor" href="#python-and-uv"></a>
 </h2>
 <hr class="half-width">
-<p><a href="https://python.org" class="external-link">Python</a> is a popular language for
-research computing, and great for general-purpose programming as well.
-Installing all of its research packages individually can be a bit
-difficult, so we will use <a href="https://docs.astral.sh/uv/" class="external-link">uv</a> to
-install and manage Python.</p>
+<p><a href="https://python.org" class="external-link">Python</a> is a popular programming
+language for research computing, and great for general-purpose
+programming as well. People share add-ons for Python, called
+<strong>packages</strong>, that help with tasks such as analyzing data
+and drawing plots. Installing Python and its packages individually can
+be a bit difficult, so we will use a program called <a href="https://docs.astral.sh/uv/" class="external-link">uv</a> to do it.</p>
+<p>You only need to install uv now. We will use uv to install Python as
+a part of the workshop, so you do not need to install Python
+yourself.</p>
 </section><section><h2 class="section-heading" id="installing-uv">Installing uv<a class="anchor" aria-label="anchor" href="#installing-uv"></a>
 </h2>
 <hr class="half-width">
-<p>Follow the <a href="https://docs.astral.sh/uv/getting-started/installation/" class="external-link">uv
-installation instructions</a> to install uv on your system. We will use
-uv to install Python as a part of the workshop, so you do not need to
-install Python yourself.</p>
-</section><section><h2 class="section-heading" id="verifying-the-installation">Verifying the Installation<a class="anchor" aria-label="anchor" href="#verifying-the-installation"></a>
-</h2>
-<hr class="half-width">
-<p>If VSCode was open while you installed uv, close all of its windows
-and launch it again so that it can find uv. Then open a terminal by
-selecting “Terminal” and then “New Terminal” from the menu bar. On
-Windows, this should be a Git Bash terminal, as set up in <a href="01-shell.html">Installing the Bash Shell</a>. Then run:</p>
+<p>In VSCode, open a terminal by selecting “Terminal” and then “New
+Terminal” from the menu bar. On Windows, this should be a Git Bash
+terminal, as set up in <a href="01-shell.html">Installing the Bash
+Shell</a>. Then copy the command for your operating system, paste it
+into the terminal, and press <kbd>Enter</kbd>/<kbd>Return</kbd>.</p>
+<div class="tabs">
+<nav><div id="nav-tab-1" class="nav nav-tabs" role="tablist">
+<button class="nav-link active" id="nav-tab-1-Windows" name="Windows" data-bs-toggle="tab" data-bs-target="#nav-tabpanel-1-Windows" type="button" role="tab" aria-controls="nav-tabpanel-1-Windows" aria-selected="true">
+  <h3 class="tab-header" id="nav-tab-heading-1-Windows">
+  Windows
+  </h3>
+</button>
+<button class="nav-link" id="nav-tab-1-MacOS" name="MacOS" data-bs-toggle="tab" data-bs-target="#nav-tabpanel-1-MacOS" type="button" role="tab" aria-controls="nav-tabpanel-1-MacOS" aria-selected="false">
+  <h3 class="tab-header" id="nav-tab-heading-1-MacOS">
+  MacOS
+  </h3>
+</button>
+<button class="nav-link" id="nav-tab-1-Linux" name="Linux" data-bs-toggle="tab" data-bs-target="#nav-tabpanel-1-Linux" type="button" role="tab" aria-controls="nav-tabpanel-1-Linux" aria-selected="false">
+  <h3 class="tab-header" id="nav-tab-heading-1-Linux">
+  Linux
+  </h3>
+</button>
+</div>
+</nav><div id="nav-tabContent-1" class="tab-content">
+<div id="nav-tabpanel-1-Windows" class="tab-pane show active" aria-labelledby="nav-tab-1-Windows" role="tabpanel">
 <div class="codewrapper sourceCode" id="cb1">
 <h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
-<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" tabindex="-1" aria-label="code-block-1-1"></a><span class="ex">uv</span> <span class="at">--version</span></span></code></pre>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" tabindex="-1" aria-label="code-block-1-1"></a><span class="ex">powershell</span> <span class="at">-ExecutionPolicy</span> ByPass <span class="at">-c</span> <span class="st">"irm https://astral.sh/uv/install.ps1 | iex"</span></span></code></pre>
+</div>
+</div>
+<div id="nav-tabpanel-1-MacOS" class="tab-pane" aria-labelledby="nav-tab-1-MacOS" role="tabpanel">
+<div class="codewrapper sourceCode" id="cb2">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" tabindex="-1" aria-label="code-block-2-1"></a><span class="ex">curl</span> <span class="at">-LsSf</span> https://astral.sh/uv/install.sh <span class="kw">|</span> <span class="fu">sh</span></span></code></pre>
+</div>
+</div>
+<div id="nav-tabpanel-1-Linux" class="tab-pane" aria-labelledby="nav-tab-1-Linux" role="tabpanel">
+<div class="codewrapper sourceCode" id="cb3">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" tabindex="-1" aria-label="code-block-3-1"></a><span class="ex">curl</span> <span class="at">-LsSf</span> https://astral.sh/uv/install.sh <span class="kw">|</span> <span class="fu">sh</span></span></code></pre>
+</div>
+</div>
+</div>
+</div>
+<p>This downloads uv’s installer and runs it. You don’t need to
+understand each part of the command. Wait for the prompt to come back
+before you continue.</p>
+<p>uv is installed in your own user folder, so you should not need
+administrator rights.</p>
+</section><section><h2 class="section-heading" id="verifying-the-installation">Verifying the Installation<a class="anchor" aria-label="anchor" href="#verifying-the-installation"></a>
+</h2>
+<hr class="half-width">
+<ol style="list-style-type: decimal">
+<li>Quit VSCode completely and launch it again so that it can find uv.
+On MacOS, press <kbd>Cmd</kbd>+<kbd>Q</kbd>, because closing the window
+doesn’t quit the application.</li>
+<li>Open a new terminal, as you did above.</li>
+<li>Run this command:</li>
+</ol>
+<div class="codewrapper sourceCode" id="cb4">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" tabindex="-1" aria-label="code-block-4-1"></a><span class="ex">uv</span> <span class="at">--version</span></span></code></pre>
 </div>
 <p>If uv is installed, you should see a message that starts with
 <code>uv</code>, followed by a version number.</p>
+<div id="if-it-didnt-work" class="callout">
+<div class="callout-square">
+<i class="callout-icon" data-feather="bell"></i>
+</div>
+<span class="callout-header">Callout</span>
+<div id="if-it-didnt-work" class="callout-inner">
+<h3 class="callout-title">If It Didn’t Work</h3>
+<div class="callout-content">
+<ul>
+<li>
+<strong>If you see <code>uv: command not found</code></strong> (or
+<code>command not found: uv</code>), your terminal can’t find uv. Quit
+every VSCode window, launch VSCode again, and retry
+<code>uv --version</code> in a new terminal. If that doesn’t help,
+restart your computer and try once more.</li>
+<li>
+<strong>If the install command printed an error</strong>, check that
+you copied the whole command and that you are connected to the internet,
+then run it again. The <a href="https://docs.astral.sh/uv/getting-started/installation/" class="external-link">uv
+installation instructions</a> list other ways to install it.</li>
+<li>
+<strong>If you’re still stuck</strong>, copy all of the text in the
+terminal and send it to the workshop organizers, along with which
+operating system you use. Please do this before the workshop so that we
+have time to help.</li>
+</ul>
+</div>
+</div>
+</div>
+</section><section><h2 class="section-heading" id="are-you-ready">Are You Ready?<a class="anchor" aria-label="anchor" href="#are-you-ready"></a>
+</h2>
+<hr class="half-width">
+<p>You have finished the setup if you can say yes to each of these:</p>
+<ul>
+<li>VSCode opens.</li>
+<li>You can find the <code>notes.txt</code> file you made in your
+<code>workshop-practice</code> folder (see <a href="00-vscode.html">Installing VSCode</a>).</li>
+<li>Each of these commands prints a version number when you run it in a
+VSCode terminal:</li>
+</ul>
+<div class="codewrapper sourceCode" id="cb5">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" tabindex="-1" aria-label="code-block-5-1"></a><span class="fu">bash</span> <span class="at">--version</span></span>
+<span id="cb5-2"><a href="#cb5-2" tabindex="-1" aria-label="code-block-5-2"></a><span class="fu">git</span> <span class="at">--version</span></span>
+<span id="cb5-3"><a href="#cb5-3" tabindex="-1" aria-label="code-block-5-3"></a><span class="ex">uv</span> <span class="at">--version</span></span></code></pre>
+</div>
+<div id="keypoints1" class="callout keypoints">
+<div class="callout-square">
+<i class="callout-icon" data-feather="key"></i>
+</div>
+<h2 class="callout-header">Key Points</h2>
+<div class="callout-inner">
+<div class="callout-content">
+<ul>
+<li>uv installs and manages Python and its packages.</li>
+<li>You will install Python with uv during the workshop, not
+before.</li>
+<li>If any check fails, ask for help before the workshop.</li>
+</ul>
+</div>
+</div>
+</div>
 </section></section>
 </div>
     </main>

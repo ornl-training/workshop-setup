@@ -113,7 +113,7 @@
     <a id="search-button-nav" class="btn btn-primary" href="aio.html" role="button" aria-label="Search the All In One page">Search the All In One page</a>
   </div><!--/div.container-fluid -->
 </nav><aside class="col-md-12 lesson-progress"><div class="progress software">
-    <div class="progress-bar software" role="progressbar" style="width: 83%" aria-valuenow="83" aria-valuemin="0" aria-valuemax="100" aria-label="Lesson Progress">83%</div>
+    <div class="progress-bar software" role="progressbar" style="width: 86%" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100" aria-label="Lesson Progress">86%</div>
   </div>
 </aside><div class="container">
       <div class="row">
@@ -238,6 +238,7 @@
         <ul><li><a href="#python-and-uv">Python and uv</a></li>
 <li><a href="#installing-uv">Installing uv</a></li>
 <li><a href="#verifying-the-installation">Verifying the Installation</a></li>
+<li><a href="#are-you-ready">Are You Ready?</a></li>
         </ul></div><!--/div.accordion-body-->
     </div><!--/div.accordion-collapse-->
 
@@ -327,29 +328,161 @@
 
         
 
+<div class="overview card">
+<h2 class="card-header">Overview</h2>
+<div class="row g-0">
+<div class="col-md-4">
+<div class="card-body">
+<div class="inner">
+<h3 class="card-title">Questions</h3>
+<ul><li>What do I need to install before I can use Python in the
+workshop?</li>
+<li>How do I know that I’m ready?</li>
+</ul></div>
+</div>
+</div>
+<div class="col-md-8">
+<div class="card-body">
+<div class="inner bordered">
+<h3 class="card-title">Objectives</h3>
+<ul><li>Install uv and check that it works.</li>
+<li>Confirm that all of your workshop setup is complete.</li>
+</ul></div>
+</div>
+</div>
+</div>
+</div>
 <section><h2 class="section-heading" id="python-and-uv">Python and uv<a class="anchor" aria-label="anchor" href="#python-and-uv"></a></h2>
-<hr class="half-width"><p><a href="https://python.org" class="external-link">Python</a> is a popular language for
-research computing, and great for general-purpose programming as well.
-Installing all of its research packages individually can be a bit
-difficult, so we will use <a href="https://docs.astral.sh/uv/" class="external-link">uv</a> to
-install and manage Python.</p>
+<hr class="half-width"><p><a href="https://python.org" class="external-link">Python</a> is a popular programming
+language for research computing, and great for general-purpose
+programming as well. People share add-ons for Python, called
+<strong>packages</strong>, that help with tasks such as analyzing data
+and drawing plots. Installing Python and its packages individually can
+be a bit difficult, so we will use a program called <a href="https://docs.astral.sh/uv/" class="external-link">uv</a> to do it.</p>
+<p>You only need to install uv now. We will use uv to install Python as
+a part of the workshop, so you do not need to install Python
+yourself.</p>
 </section><section><h2 class="section-heading" id="installing-uv">Installing uv<a class="anchor" aria-label="anchor" href="#installing-uv"></a></h2>
-<hr class="half-width"><p>Follow the <a href="https://docs.astral.sh/uv/getting-started/installation/" class="external-link">uv
-installation instructions</a> to install uv on your system. We will use
-uv to install Python as a part of the workshop, so you do not need to
-install Python yourself.</p>
-</section><section><h2 class="section-heading" id="verifying-the-installation">Verifying the Installation<a class="anchor" aria-label="anchor" href="#verifying-the-installation"></a></h2>
-<hr class="half-width"><p>If VSCode was open while you installed uv, close all of its windows
-and launch it again so that it can find uv. Then open a terminal by
-selecting “Terminal” and then “New Terminal” from the menu bar. On
-Windows, this should be a Git Bash terminal, as set up in <a href="01-shell.html">Installing the Bash Shell</a>. Then run:</p>
+<hr class="half-width"><p>In VSCode, open a terminal by selecting “Terminal” and then “New
+Terminal” from the menu bar. On Windows, this should be a Git Bash
+terminal, as set up in <a href="01-shell.html">Installing the Bash
+Shell</a>. Then copy the command for your operating system, paste it
+into the terminal, and press <kbd>Enter</kbd>/<kbd>Return</kbd>.</p>
+<div class="tabs">
+<nav><div id="nav-tab-1" class="nav nav-tabs" role="tablist">
+<button class="nav-link active" id="nav-tab-1-Windows" name="Windows" data-bs-toggle="tab" data-bs-target="#nav-tabpanel-1-Windows" type="button" role="tab" aria-controls="nav-tabpanel-1-Windows" aria-selected="true">
+  <h3 class="tab-header" id="nav-tab-heading-1-Windows">
+  Windows
+  </h3>
+</button>
+<button class="nav-link" id="nav-tab-1-MacOS" name="MacOS" data-bs-toggle="tab" data-bs-target="#nav-tabpanel-1-MacOS" type="button" role="tab" aria-controls="nav-tabpanel-1-MacOS" aria-selected="false">
+  <h3 class="tab-header" id="nav-tab-heading-1-MacOS">
+  MacOS
+  </h3>
+</button>
+<button class="nav-link" id="nav-tab-1-Linux" name="Linux" data-bs-toggle="tab" data-bs-target="#nav-tabpanel-1-Linux" type="button" role="tab" aria-controls="nav-tabpanel-1-Linux" aria-selected="false">
+  <h3 class="tab-header" id="nav-tab-heading-1-Linux">
+  Linux
+  </h3>
+</button>
+</div>
+</nav><div id="nav-tabContent-1" class="tab-content">
+<div id="nav-tabpanel-1-Windows" class="tab-pane show active" aria-labelledby="nav-tab-1-Windows" role="tabpanel">
 <div class="codewrapper sourceCode" id="cb1">
 <h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
-<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" tabindex="-1" aria-label="code-block-1-1"></a><span class="ex">uv</span> <span class="at">--version</span></span></code></pre>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" tabindex="-1" aria-label="code-block-1-1"></a><span class="ex">powershell</span> <span class="at">-ExecutionPolicy</span> ByPass <span class="at">-c</span> <span class="st">"irm https://astral.sh/uv/install.ps1 | iex"</span></span></code></pre>
+</div>
+</div>
+<div id="nav-tabpanel-1-MacOS" class="tab-pane" aria-labelledby="nav-tab-1-MacOS" role="tabpanel">
+<div class="codewrapper sourceCode" id="cb2">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" tabindex="-1" aria-label="code-block-2-1"></a><span class="ex">curl</span> <span class="at">-LsSf</span> https://astral.sh/uv/install.sh <span class="kw">|</span> <span class="fu">sh</span></span></code></pre>
+</div>
+</div>
+<div id="nav-tabpanel-1-Linux" class="tab-pane" aria-labelledby="nav-tab-1-Linux" role="tabpanel">
+<div class="codewrapper sourceCode" id="cb3">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" tabindex="-1" aria-label="code-block-3-1"></a><span class="ex">curl</span> <span class="at">-LsSf</span> https://astral.sh/uv/install.sh <span class="kw">|</span> <span class="fu">sh</span></span></code></pre>
+</div>
+</div>
+</div>
+</div>
+<p>This downloads uv’s installer and runs it. You don’t need to
+understand each part of the command. Wait for the prompt to come back
+before you continue.</p>
+<p>uv is installed in your own user folder, so you should not need
+administrator rights.</p>
+</section><section><h2 class="section-heading" id="verifying-the-installation">Verifying the Installation<a class="anchor" aria-label="anchor" href="#verifying-the-installation"></a></h2>
+<hr class="half-width"><ol style="list-style-type: decimal"><li>Quit VSCode completely and launch it again so that it can find uv.
+On MacOS, press <kbd>Cmd</kbd>+<kbd>Q</kbd>, because closing the window
+doesn’t quit the application.</li>
+<li>Open a new terminal, as you did above.</li>
+<li>Run this command:</li>
+</ol><div class="codewrapper sourceCode" id="cb4">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" tabindex="-1" aria-label="code-block-4-1"></a><span class="ex">uv</span> <span class="at">--version</span></span></code></pre>
 </div>
 <p>If uv is installed, you should see a message that starts with
 <code>uv</code>, followed by a version number.</p>
+<div id="if-it-didnt-work" class="callout">
+<div class="callout-square">
+<i class="callout-icon" data-feather="bell"></i>
+</div>
+<span class="callout-header">Callout</span>
+<div id="if-it-didnt-work" class="callout-inner">
+<h3 class="callout-title">If It Didn’t Work</h3>
+<div class="callout-content">
+<ul><li>
+<strong>If you see <code>uv: command not found</code></strong> (or
+<code>command not found: uv</code>), your terminal can’t find uv. Quit
+every VSCode window, launch VSCode again, and retry
+<code>uv --version</code> in a new terminal. If that doesn’t help,
+restart your computer and try once more.</li>
+<li>
+<strong>If the install command printed an error</strong>, check that
+you copied the whole command and that you are connected to the internet,
+then run it again. The <a href="https://docs.astral.sh/uv/getting-started/installation/" class="external-link">uv
+installation instructions</a> list other ways to install it.</li>
+<li>
+<strong>If you’re still stuck</strong>, copy all of the text in the
+terminal and send it to the workshop organizers, along with which
+operating system you use. Please do this before the workshop so that we
+have time to help.</li>
+</ul></div>
+</div>
+</div>
+</section><section><h2 class="section-heading" id="are-you-ready">Are You Ready?<a class="anchor" aria-label="anchor" href="#are-you-ready"></a></h2>
+<hr class="half-width"><p>You have finished the setup if you can say yes to each of these:</p>
+<ul><li>VSCode opens.</li>
+<li>You can find the <code>notes.txt</code> file you made in your
+<code>workshop-practice</code> folder (see <a href="00-vscode.html">Installing VSCode</a>).</li>
+<li>Each of these commands prints a version number when you run it in a
+VSCode terminal:</li>
+</ul><div class="codewrapper sourceCode" id="cb5">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" tabindex="-1" aria-label="code-block-5-1"></a><span class="fu">bash</span> <span class="at">--version</span></span>
+<span id="cb5-2"><a href="#cb5-2" tabindex="-1" aria-label="code-block-5-2"></a><span class="fu">git</span> <span class="at">--version</span></span>
+<span id="cb5-3"><a href="#cb5-3" tabindex="-1" aria-label="code-block-5-3"></a><span class="ex">uv</span> <span class="at">--version</span></span></code></pre>
+</div>
+<div id="keypoints1" class="callout keypoints">
+<div class="callout-square">
+<i class="callout-icon" data-feather="key"></i>
+</div>
+<h2 class="callout-header">Key Points</h2>
+<div class="callout-inner">
+<div class="callout-content">
+<ul><li>uv installs and manages Python and its packages.</li>
+<li>You will install Python with uv during the workshop, not
+before.</li>
+<li>If any check fails, ask for help before the workshop.</li>
+</ul></div>
+</div>
+</div>
 </section></div> <!-- / div.lesson-content -->
     </main><!-- / main#main-content.main-content --><nav class="bottom-pagination mx-md-4" aria-label="Previous and Next Chapter Bottom"><div class="d-block d-sm-block d-md-none">
         <a class="chapter-link" href="02-git.html"><i aria-hidden="true" class="small-arrow" data-feather="arrow-left"></i>Previous</a>

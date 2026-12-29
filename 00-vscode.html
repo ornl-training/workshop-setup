@@ -211,6 +211,7 @@
         <ul><li><a href="#the-integrated-development-environment-ide">The Integrated Development Environment (IDE)</a></li>
 <li><a href="#installing-vscode">Installing VSCode</a></li>
 <li><a href="#getting-started-with-vscode">Getting Started with VSCode</a></li>
+<li><a href="#files-and-folders">Files and Folders</a></li>
         </ul></div><!--/div.accordion-body-->
     </div><!--/div.accordion-collapse-->
 
@@ -315,7 +316,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>Installing VSCode</h1>
-        <p>Last updated on 2026-12-04 |
+        <p>Last updated on 2026-12-29 |
 
         <a href="https://github.com/ornl-training/workshop-setup/edit/main/episodes/00-vscode.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -327,6 +328,30 @@
 
         
 
+<div class="overview card">
+<h2 class="card-header">Overview</h2>
+<div class="row g-0">
+<div class="col-md-4">
+<div class="card-body">
+<div class="inner">
+<h3 class="card-title">Questions</h3>
+<ul><li>What program will I use to write code in the workshop?</li>
+<li>How do I create a file and find it again later?</li>
+</ul></div>
+</div>
+</div>
+<div class="col-md-8">
+<div class="card-body">
+<div class="inner bordered">
+<h3 class="card-title">Objectives</h3>
+<ul><li>Install and open VSCode.</li>
+<li>Create a folder, save a file in it, and find that file on your
+computer.</li>
+</ul></div>
+</div>
+</div>
+</div>
+</div>
 <section><h2 class="section-heading" id="the-integrated-development-environment-ide">The Integrated Development Environment (IDE)<a class="anchor" aria-label="anchor" href="#the-integrated-development-environment-ide"></a></h2>
 <hr class="half-width"><p>When writing software, the most common point of interaction between
 you and your computer is an Integrated Development Environment, commonly
@@ -363,10 +388,85 @@ Beginners | 2026</a>.</p>
 <h3 class="callout-title">AI Features in VSCode</h3>
 <div class="callout-content">
 <p>By default, a new installation of VSCode will have built-in AI
-features enabled, and we recommend you turn them off initially. The VS
-Code for Absolute Beginners video has instructions for doing this at
+features enabled, and we recommend you turn them off initially. The “VS
+Code for Absolute Beginners” video has instructions for doing this at
 timestamp 42:47.</p>
 </div>
+</div>
+</div>
+</section><section><h2 class="section-heading" id="files-and-folders">Files and Folders<a class="anchor" aria-label="anchor" href="#files-and-folders"></a></h2>
+<hr class="half-width"><p>A <strong>file</strong> holds information, such as a document, an
+image, or the code for a program. A <strong>folder</strong> holds files
+and other folders. Programmers often call a folder a
+<strong>directory</strong>, but the two words mean the same thing for
+our purposes.</p>
+<p>When you write code, you need to know which folder your files are in.
+In VSCode, you will usually start by opening the folder you want to work
+in.</p>
+<div id="create-and-find-a-file" class="callout challenge">
+<div class="callout-square">
+<i class="callout-icon" data-feather="zap"></i>
+</div>
+<span class="callout-header">Challenge</span>
+<div id="create-and-find-a-file" class="callout-inner">
+<h3 class="callout-title">Create and Find a File</h3>
+<div class="callout-content">
+<ol style="list-style-type: decimal"><li>In VSCode, select “File” and then “Open Folder…” from the menu
+bar.</li>
+<li>Go to your Documents folder, create a new folder named
+<code>workshop-practice</code>, and open it. If VSCode asks whether you
+trust the authors of the files in this folder, choose “Yes”. You are the
+author!</li>
+<li>Create a new file named <code>notes.txt</code> in the folder, type a
+sentence in it, and save it.</li>
+<li>Without using VSCode, find <code>notes.txt</code> on your
+computer.</li>
+</ol></div>
+</div>
+</div>
+<div id="accordionSolution1" class="accordion challenge-accordion accordion-flush">
+<div class="accordion-item">
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
+  <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
+</button>
+<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
+<div class="accordion-body">
+<ul><li>
+<strong>To create the folder:</strong> in the window that appears
+after “Open Folder…”, click “New folder” on Windows or “New Folder” on
+MacOS. Name it <code>workshop-practice</code>, select it, and click
+“Select Folder” or “Open”.</li>
+<li>
+<strong>To create the file:</strong> the Explorer panel on the left
+of VSCode shows the name of your folder. Move your mouse over that name
+and click the “New File…” icon next to it. Type <code>notes.txt</code>
+and press <kbd>Enter</kbd>/<kbd>Return</kbd>.</li>
+<li>
+<strong>To save the file:</strong> press
+<kbd>Ctrl</kbd>+<kbd>S</kbd> on Windows and Linux, or
+<kbd>Cmd</kbd>+<kbd>S</kbd> on MacOS. A dot next to the file’s name in
+its tab means that it has changes you haven’t saved yet.</li>
+<li>
+<strong>To find the file:</strong> open File Explorer on Windows or
+Finder on MacOS, go to Documents, and open
+<code>workshop-practice</code>. Windows may show the file as
+<code>notes</code>, because it can hide the ending of a file’s
+name.</li>
+</ul></div>
+</div>
+</div>
+</div>
+<div id="keypoints1" class="callout keypoints">
+<div class="callout-square">
+<i class="callout-icon" data-feather="key"></i>
+</div>
+<h2 class="callout-header">Key Points</h2>
+<div class="callout-inner">
+<div class="callout-content">
+<ul><li>VSCode is the program we will use to write code.</li>
+<li>“Folder” and “directory” mean the same thing.</li>
+<li>Open the folder you want to work in, and save your files there.</li>
+</ul></div>
 </div>
 </div>
 </section></div> <!-- / div.lesson-content -->
@@ -429,7 +529,7 @@ timestamp 42:47.</p>
   "url": "https://ornl-training.github.io/workshop-setup/00-vscode.html",
   "identifier": "https://ornl-training.github.io/workshop-setup/00-vscode.html",
   "dateCreated": "2026-11-20",
-  "dateModified": "2026-12-04",
+  "dateModified": "2026-12-29",
   "datePublished": "2026-12-29"
 }
 

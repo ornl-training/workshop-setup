@@ -113,7 +113,7 @@
     <a id="search-button-nav" class="btn btn-primary" href="aio.html" role="button" aria-label="Search the All In One page">Search the All In One page</a>
   </div><!--/div.container-fluid -->
 </nav><aside class="col-md-12 lesson-progress"><div class="progress software">
-    <div class="progress-bar software" role="progressbar" style="width: 33%" aria-valuenow="33" aria-valuemin="0" aria-valuemax="100" aria-label="Lesson Progress">33%</div>
+    <div class="progress-bar software" role="progressbar" style="width: 43%" aria-valuenow="43" aria-valuemin="0" aria-valuemax="100" aria-label="Lesson Progress">43%</div>
   </div>
 </aside><div class="container">
       <div class="row">
@@ -219,6 +219,7 @@
       <div class="accordion-body">
         <ul><li><a href="#the-bash-shell">The Bash Shell</a></li>
 <li><a href="#installing-bash">Installing Bash</a></li>
+<li><a href="#typing-commands">Typing Commands</a></li>
 <li><a href="#verifying-the-installation">Verifying the Installation</a></li>
         </ul></div><!--/div.accordion-body-->
     </div><!--/div.accordion-collapse-->
@@ -327,9 +328,37 @@
 
         
 
+<div class="overview card">
+<h2 class="card-header">Overview</h2>
+<div class="row g-0">
+<div class="col-md-4">
+<div class="card-body">
+<div class="inner">
+<h3 class="card-title">Questions</h3>
+<ul><li>What are a terminal and a shell?</li>
+<li>How do I get Bash on my computer?</li>
+</ul></div>
+</div>
+</div>
+<div class="col-md-8">
+<div class="card-body">
+<div class="inner bordered">
+<h3 class="card-title">Objectives</h3>
+<ul><li>Install Bash, if your computer doesn’t already have it.</li>
+<li>Open a terminal in VSCode and run a command.</li>
+</ul></div>
+</div>
+</div>
+</div>
+</div>
 <section><h2 class="section-heading" id="the-bash-shell">The Bash Shell<a class="anchor" aria-label="anchor" href="#the-bash-shell"></a></h2>
-<hr class="half-width"><p>Bash is a commonly-used shell that gives you the power to do tasks
-more quickly.</p>
+<hr class="half-width"><p>Most of the time, you tell your computer what to do by clicking on
+things. You can also do it by typing commands. A
+<strong>terminal</strong> is the window you type commands into, and a
+<strong>shell</strong> is the program that reads each command and runs
+it. Bash is a commonly-used shell.</p>
+<p>On this page you only need to install Bash and check that it works.
+You don’t need to know any commands yet.</p>
 </section><section><h2 class="section-heading" id="installing-bash">Installing Bash<a class="anchor" aria-label="anchor" href="#installing-bash"></a></h2>
 <hr class="half-width"><p>Follow the instructions for your operating system.</p>
 <div class="tabs">
@@ -351,7 +380,7 @@ more quickly.</p>
 </button>
 </div>
 </nav><div id="nav-tabContent-1" class="tab-content">
-<div id="nav-tabpanel-1-Windows" class="tab-pane show active" aria-labelledby="nav-tab-1-Windows" role="tabpanel">
+<div id="nav-tabpanel-1-Windows" class="tab-pane show active" role="tabpanel" aria-labelledby="nav-tab-1-Windows">
 <ol style="list-style-type: decimal"><li>Click on “Next” four times (two times if you’ve previously installed
 Git). You don’t need to change anything in the Information, location,
 components, and start menu screens.</li>
@@ -445,42 +474,51 @@ shown: <code>setx HOME "%USERPROFILE%"</code>
 </ol><p>This will provide you with both Git and Bash in the Git Bash
 program.</p>
 </div>
-<div id="nav-tabpanel-1-MacOS" class="tab-pane" aria-labelledby="nav-tab-1-MacOS" role="tabpanel">
-<p>The default shell in Mac OS X Ventura and newer versions is Zsh, but
-Bash is available in all versions, so no need to install anything. You
-access Bash from the Terminal (found in
-<code>/Applications/Utilities</code>). You may want to keep Terminal in
-your dock for this workshop.</p>
-<p>To see if your default shell is Bash type <code>echo $SHELL</code> in
-Terminal and press the <kbd>Return</kbd> key. If the message printed
-does not end with ‘/bash’ then your default is something else, you can
-change your current shell to Bash by typing <code>bash</code> and then
-pressing <kbd>Return</kbd>. To check your current shell type
-<code>echo $0</code> and press <kbd>Return</kbd>.</p>
-<p>To change your default shell to Bash type
-<code>chsh -s /bin/bash</code> and press the <kbd>Return</kbd> key, then
-reboot for the change to take effect. To change your default back to
-Zsh, type <code>chsh -s /bin/zsh</code>, press the <kbd>Return</kbd> key
-and reboot. To check available shells, type
-<code>cat /etc/shells</code>.</p>
+<div id="nav-tabpanel-1-MacOS" class="tab-pane" role="tabpanel" aria-labelledby="nav-tab-1-MacOS">
+<p>Bash is already on your Mac, so you don’t need to install anything.
+Since MacOS 10.15 (Catalina), a new terminal starts a similar shell
+called Zsh instead. That’s fine for this setup, and you can start Bash
+at any time by typing <code>bash</code> in a terminal and pressing
+<kbd>Return</kbd>.</p>
 </div>
-<div id="nav-tabpanel-1-Linux" class="tab-pane" aria-labelledby="nav-tab-1-Linux" role="tabpanel">
+<div id="nav-tabpanel-1-Linux" class="tab-pane" role="tabpanel" aria-labelledby="nav-tab-1-Linux">
 <p>The default shell is usually Bash and there is usually no need to
 install anything.</p>
-<p>To see if your default shell is Bash type <code>echo $SHELL</code> in
-a terminal and press the <kbd>Return</kbd> key. If the message printed
-does not end with ‘/bash’ then your default is something else, you can
-change your current shell to Bash by typing <code>bash</code> and then
-pressing <kbd>Return</kbd>. To check your current shell type
-<code>echo $0</code> and press <kbd>Return</kbd>.</p>
-<p>To change your default shell to Bash type
-<code>chsh -s /bin/bash</code> and press the <kbd>Return</kbd> key, then
-reboot for the change to take effect. To check available shells, type
-<code>cat /etc/shells</code>.</p>
 </div>
 </div>
 </div>
-</section><section><h2 class="section-heading" id="verifying-the-installation">Verifying the Installation<a class="anchor" aria-label="anchor" href="#verifying-the-installation"></a></h2>
+<div id="optional-making-bash-your-default-shell-on-macos-or-linux" class="callout">
+<div class="callout-square">
+<i class="callout-icon" data-feather="bell"></i>
+</div>
+<span class="callout-header">Callout</span>
+<div id="optional-making-bash-your-default-shell-on-macos-or-linux" class="callout-inner">
+<h3 class="callout-title">Optional: Making Bash Your Default Shell on
+MacOS or Linux</h3>
+<div class="callout-content">
+<p>You don’t need to do this to finish the setup.</p>
+<p>To see your default shell, type <code>echo $SHELL</code> in a
+terminal and press <kbd>Enter</kbd>/<kbd>Return</kbd>. If the message
+printed does not end with <code>/bash</code>, you can change your
+default by running <code>chsh -s /bin/bash</code> and then rebooting. To
+change back to Zsh, run <code>chsh -s /bin/zsh</code> and reboot. To
+list the available shells, run <code>cat /etc/shells</code>.</p>
+</div>
+</div>
+</div>
+</section><section><h2 class="section-heading" id="typing-commands">Typing Commands<a class="anchor" aria-label="anchor" href="#typing-commands"></a></h2>
+<hr class="half-width"><p>You will use the same steps every time you run a command:</p>
+<ol style="list-style-type: decimal"><li>Wait for the <strong>prompt</strong>. This is a short piece of text,
+often ending in <code>$</code> or <code>%</code>, that means the shell
+is ready for a command.</li>
+<li>Type the command exactly as shown, or copy and paste it. To paste
+into the VSCode terminal, press <kbd>Ctrl</kbd>+<kbd>V</kbd> on Windows,
+<kbd>Cmd</kbd>+<kbd>V</kbd> on MacOS, or
+<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd> on Linux.</li>
+<li>Press <kbd>Enter</kbd>/<kbd>Return</kbd> to run it.</li>
+<li>Wait for the prompt to come back, which means the command has
+finished. Some commands print nothing when they succeed.</li>
+</ol></section><section><h2 class="section-heading" id="verifying-the-installation">Verifying the Installation<a class="anchor" aria-label="anchor" href="#verifying-the-installation"></a></h2>
 <hr class="half-width"><p>VSCode has a built-in terminal, which we will use to check that Bash
 is available.</p>
 <ol style="list-style-type: decimal"><li>If VSCode was open while you installed Bash, close all of its
@@ -503,6 +541,21 @@ Profile”, and choose “Git Bash”. Then open another terminal with
 </div>
 <p>If Bash is available, you should see a message that starts with
 <code>GNU bash, version</code>.</p>
+<div id="keypoints1" class="callout keypoints">
+<div class="callout-square">
+<i class="callout-icon" data-feather="key"></i>
+</div>
+<h2 class="callout-header">Key Points</h2>
+<div class="callout-inner">
+<div class="callout-content">
+<ul><li>A terminal is where you type commands, and a shell is the program
+that runs them.</li>
+<li>Open a terminal in VSCode with “Terminal” and then “New
+Terminal”.</li>
+<li>On Windows, use a Git Bash terminal for the workshop.</li>
+</ul></div>
+</div>
+</div>
 </section></div> <!-- / div.lesson-content -->
     </main><!-- / main#main-content.main-content --><nav class="bottom-pagination mx-md-4" aria-label="Previous and Next Chapter Bottom"><div class="d-block d-sm-block d-md-none">
         <a class="chapter-link" href="00-vscode.html"><i aria-hidden="true" class="small-arrow" data-feather="arrow-left"></i>Previous</a>

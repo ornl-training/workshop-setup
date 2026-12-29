@@ -4,9 +4,28 @@ teaching: 10
 exercises: 0
 ---
 
+:::::::::::::::::: questions
+
+- What are a terminal and a shell?
+- How do I get Bash on my computer?
+
+::::::::::::::::::
+
+:::::::::::::::::: objectives
+
+- Install Bash, if your computer doesn't already have it.
+- Open a terminal in VSCode and run a command.
+
+::::::::::::::::::
+
 ## The Bash Shell
 
-Bash is a commonly-used shell that gives you the power to do tasks more quickly.
+Most of the time, you tell your computer what to do by clicking on things. You can also do it by
+typing commands. A **terminal** is the window you type commands into, and a **shell** is the program
+that reads each command and runs it. Bash is a commonly-used shell.
+
+On this page you only need to install Bash and check that it works. You don't need to know any
+commands yet.
 
 ## Installing Bash
 
@@ -51,33 +70,41 @@ This will provide you with both Git and Bash in the Git Bash program.
 
 ### MacOS
 
-The default shell in Mac OS X Ventura and newer versions is Zsh, but Bash is available in all
-versions, so no need to install anything. You access Bash from the Terminal (found in
-`/Applications/Utilities`). You may want to keep Terminal in your dock for this workshop.
-
-To see if your default shell is Bash type `echo $SHELL` in Terminal and press the
-<kbd>Return</kbd> key. If the message printed does not end with '/bash' then your default is
-something else, you can change your current shell to Bash by typing `bash` and then pressing
-<kbd>Return</kbd>. To check your current shell type `echo $0` and press <kbd>Return</kbd>.
-
-To change your default shell to Bash type `chsh -s /bin/bash` and press the <kbd>Return</kbd> key,
-then reboot for the change to take effect. To change your default back to Zsh, type
-`chsh -s /bin/zsh`, press the <kbd>Return</kbd> key and reboot. To check available shells, type
-`cat /etc/shells`.
+Bash is already on your Mac, so you don't need to install anything. Since MacOS 10.15 (Catalina), a
+new terminal starts a similar shell called Zsh instead. That's fine for this setup, and you can
+start Bash at any time by typing `bash` in a terminal and pressing <kbd>Return</kbd>.
 
 ### Linux
 
 The default shell is usually Bash and there is usually no need to install anything.
 
-To see if your default shell is Bash type `echo $SHELL` in a terminal and press the
-<kbd>Return</kbd> key. If the message printed does not end with '/bash' then your default is
-something else, you can change your current shell to Bash by typing `bash` and then pressing
-<kbd>Return</kbd>. To check your current shell type `echo $0` and press <kbd>Return</kbd>.
-
-To change your default shell to Bash type `chsh -s /bin/bash` and press the <kbd>Return</kbd> key,
-then reboot for the change to take effect. To check available shells, type `cat /etc/shells`.
-
 :::
+
+:::::::::::::::::: callout
+
+## Optional: Making Bash Your Default Shell on MacOS or Linux
+
+You don't need to do this to finish the setup.
+
+To see your default shell, type `echo $SHELL` in a terminal and press
+<kbd>Enter</kbd>/<kbd>Return</kbd>. If the message printed does not end with `/bash`, you can change
+your default by running `chsh -s /bin/bash` and then rebooting. To change back to Zsh, run
+`chsh -s /bin/zsh` and reboot. To list the available shells, run `cat /etc/shells`.
+
+::::::::::::::::::
+
+## Typing Commands
+
+You will use the same steps every time you run a command:
+
+1. Wait for the **prompt**. This is a short piece of text, often ending in `$` or `%`, that means the
+   shell is ready for a command.
+2. Type the command exactly as shown, or copy and paste it. To paste into the VSCode terminal, press
+   <kbd>Ctrl</kbd>+<kbd>V</kbd> on Windows, <kbd>Cmd</kbd>+<kbd>V</kbd> on MacOS, or
+   <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd> on Linux.
+3. Press <kbd>Enter</kbd>/<kbd>Return</kbd> to run it.
+4. Wait for the prompt to come back, which means the command has finished. Some commands print
+   nothing when they succeed.
 
 ## Verifying the Installation
 
@@ -97,3 +124,11 @@ bash --version
 ```
 
 If Bash is available, you should see a message that starts with `GNU bash, version`.
+
+:::::::::::::::::: keypoints
+
+- A terminal is where you type commands, and a shell is the program that runs them.
+- Open a terminal in VSCode with "Terminal" and then "New Terminal".
+- On Windows, use a Git Bash terminal for the workshop.
+
+::::::::::::::::::

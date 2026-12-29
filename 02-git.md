@@ -4,18 +4,25 @@ teaching: 5
 exercises: 0
 ---
 
+:::::::::::::::::: questions
+
+- What is Git, and how is it different from GitHub and GitLab?
+- Which accounts do I need?
+
+::::::::::::::::::
+
+:::::::::::::::::: objectives
+
+- Install Git and check that it works.
+- Set up the accounts you need for the Git lesson.
+
+::::::::::::::::::
+
 ## Git
 
-Git is a version control system that lets you track who made changes to what when and has options
-for easily updating a shared or public version of your code on [github.com](https://github.com/).
-You will need a
-[supported web browser](https://help.github.com/articles/supported-browsers/).
-
-You will need an account at [github.com](https://github.com/) for parts of the Git lesson. Basic
-GitHub accounts are free. We encourage you to create a GitHub account if you don't have one already.
-Please consider what personal information you'd like to reveal. For example, you may want to review
-these [instructions for keeping your email address private](https://help.github.com/articles/keeping-your-email-address-private/)
-provided at GitHub.
+Git is a program that keeps a history of your files, so you can see what changed, when it changed, who
+changed it, and go back to earlier versions of your files. This is called **version control**. Git runs on 
+your own computer and doesn't need an account.
 
 ## Installing Git
 
@@ -55,3 +62,26 @@ git --version
 ```
 
 If Git is installed, you should see a message that starts with `git version`.
+
+## Where Git Projects Live Online
+
+People often keep a copy of a Git project on a website, so that they can share it and work on it with
+others. The most popular website for this is [GitHub](https://github.com), but since it is an external resource, we don't typically put ORNL-owned software there.
+
+### ORNL GitLab
+
+Instead, we normally use one of ORNL's self-managed GitLab instances, which offer similar functionality to GitHub. For our workshops, we will use the low-sensitivity instance [code.ornl.gov](https://code.ornl.gov/).
+
+1. Open [code.ornl.gov](https://code.ornl.gov/) in your web browser.
+2. Sign in.
+3. Check that you see a GitLab page with your account's icon on it.
+
+If you can't sign in, contact the workshop organizers.
+
+:::::::::::::::::: keypoints
+
+- Git is a program on your computer. GitHub and GitLab are websites that hold copies of Git projects.
+- ORNL's low-sensitivity GitLab site is code.ornl.gov.
+- You need an account on code.ornl.gov for the Git lesson.
+
+::::::::::::::::::
